@@ -100,7 +100,8 @@
  * [Protótipos](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Prot%C3%B3tipos)
 * [Especificação de Casos de Teste](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Teste)
 * [Relatório de Teste](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Relat%C3%B3rio-de-Teste)
-* [API](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/REST-API-Trezentos)
+* [API :warning:](https://github.com/Projeto-Fragelli/2017.1-Trezentos-RestAPI)
+* [Banco de Dados :warning: ]()
 
 ## Encerramento
 
