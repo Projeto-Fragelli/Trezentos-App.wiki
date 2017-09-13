@@ -1,3 +1,4 @@
+![postgresql](https://user-images.githubusercontent.com/18387694/30388629-a16c661a-9886-11e7-9e82-3f6a22d10272.jpg)
 
 # Instalação 
 ## Postgres 
