@@ -10,10 +10,10 @@
 
 [3. Backup and Restore](#3-backup-and-restore)
  > [3.1 Backup](#31-backup-)  
- > [3.2 Restore](#32-restore)  
+ > [3.2 Restore](#32-restore) 
 
-
-
+[4. Commands](#4-commands)
+ 
 
 ## 1. Instalação 
 ### 1.1 Postgres 
@@ -56,8 +56,8 @@ http://localhost:5050
 ```
 
 
-# 2. Manage
-## Switching Over to the postgres Account
+## 2. Manage
+### 2.1 Switching Over to the postgres Account
 
 The installation procedure created a user account called postgres that is associated with the default Postgres role. In order to use Postgres, we can log into that account.
 
@@ -82,7 +82,7 @@ postgres=# \q
 
 ```
 
-# 3. Backup and Restore
+## 3. Backup and Restore
 
 ### 3.1 Backup
 ```
@@ -94,28 +94,28 @@ pg_dump -U username -f backup.sql database_name
 psql -d database_name -f backup.sql
 ```
 
-# 4. Commands
+## 4. Commands
 
-### List Databases
+### 4.1 List Databases
 ```
-postgres=# \l
+pos#tgres=# \l
 ```
 
-### List Table
+### 4.2 List Table
 ```
 postgres=# \d
 ```
 
-### Connect to a Database
+### 4.3 Connect to a Database
 ```
 postgres=# \c database_name
 ```
-### Create Database
+### 4.4 Create Database
 ```
 postgres=# create database dbname;
 ```
 
-### Create Table
+### 4.5 Create Table
 ```
 postgres=# create table table_name(
    column1 datatype,
@@ -126,17 +126,17 @@ postgres=# create table table_name(
    PRIMARY KEY( one or more columns )
 );
 ```
-### Drop Database
+### 4.6 Drop Database
 ```
 postgres=# drop database trezentos;
 ```
 
-### Drop Table
+### 4.7 Drop Table
 ```
 postgres=# drop table user, company;
 ```
 
-### Exit out 
+### 4.8 Exit out 
 ```
 postgres=# \q
 ```
