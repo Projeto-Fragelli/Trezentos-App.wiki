@@ -98,7 +98,7 @@ psql -d database_name -f backup.sql
 
 ### 4.1 List Databases
 ```
-pos#tgres=# \l
+postgres=# \l
 ```
 
 ### 4.2 List Table
