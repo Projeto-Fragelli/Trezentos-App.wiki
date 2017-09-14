@@ -1,7 +1,7 @@
 # Banco de Dados
 - [Modelagem](https://github.com/Projeto-Fragelli/Trezentos-App/wiki/Banco-de-Dados)
 - [Configuração de Ambiente](https://github.com/Projeto-Fragelli/Trezentos-App/wiki/Postgres)
-- [.sql](https://drive.google.com/open?id=0B2VhU_6ISiJXTkk0c2w1VkE1OE0)
+- [.sql](https://github.com/Projeto-Fragelli/Trezentos-App/wiki/SQL)
 
 
 # Release 03 :warning: 
