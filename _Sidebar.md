@@ -1,14 +1,13 @@
-# Banco de Dados
-- [Modelagem](https://github.com/Projeto-Fragelli/Trezentos-App/wiki/Banco-de-Dados)
-- [Configuração de Ambiente](https://github.com/Projeto-Fragelli/Trezentos-App/wiki/Postgres)
-- [.sql](https://github.com/Projeto-Fragelli/Trezentos-App/wiki/SQL)
-
-
 # Release 03 :warning: 
 - [Planejamento da Release]()
 * [API :warning:](https://github.com/Projeto-Fragelli/2017.1-Trezentos-RestAPI)
 
+## Banco de Dados
+- [Modelagem](https://github.com/Projeto-Fragelli/Trezentos-App/wiki/Banco-de-Dados)
+- [Configuração de Ambiente](https://github.com/Projeto-Fragelli/Trezentos-App/wiki/Postgres)
+- [.sql](https://github.com/Projeto-Fragelli/Trezentos-App/wiki/SQL)
 
+----
 
 # Release 02
 
