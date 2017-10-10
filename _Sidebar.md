@@ -18,50 +18,10 @@
 - [EVM](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Earned-Value-Management)
 
 ## Sprints
-
-**Sprint 0**
-
-- [Planejamento](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-Sprint-0)
-
-- [Resultados](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Resultados-Sprint-0)
-
-**Sprint 1**
-
-- [Planejamento](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-Sprint-1)
-
-- [Resultados](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Resultados-Sprint-1)
-
-
-**Sprint 2**
-
-- [Planejamento](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-Sprint-2)
-
-- [Resultados](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Resultados-Sprint-2)
-
-**Sprint 3**
-
-- [Planejamento](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-Sprint-3)
-
-- [Resultados](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Resultados-Sprint-3)
-
-
-**Sprint 4**
-
-- [Planejamento](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-Sprint-4)
-
-- [Resultados](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Resultados-Sprint-4)
-
-
-**Sprint 5**
-
-- [Planejamento](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Planejamento-Sprint-5)
-
-- [Resultados](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Resultados-Sprint-5)
-
-## Encerramento
-
-* [_Release Notes_](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Release-Notes-R2)
-* [Apresentação](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Apresenta%C3%A7%C3%A3o-Release-2)
+- [Sprint 1](https://github.com/Projeto-Fragelli/Trezentos-App/wiki/Sprint-1)
+- [Sprint 2]()
+- [Sprint 3]()
+- [Sprint 4 :soon:]()
 
 -----
 
@@ -71,6 +31,8 @@
 * [Atas de Reunião](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Atas-de-Reuni%C3%A3o)
 * [Atas de Dojo](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Atas-de-Dojo)
 * [Política de Trabalho](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Pol%C3%ADtica-de-Trabalho)
+
+
 
 ### Gerenciamento do Projeto
 * [Termo de Abertura do Projeto](https://github.com/fga-gpp-mds/2017.1-Trezentos/wiki/Termo-de-Abertura-do-Projeto)
