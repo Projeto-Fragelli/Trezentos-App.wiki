@@ -10,7 +10,7 @@
 
 ## 1. Histórias da Sprint
 
-TS - Eu como desenvolvedor desejo criar na API a criação das salas para que os usuário possam criar as salas na aplicação.
+TS05 - Eu como desenvolvedor desejo criar na API a criação das salas para que os usuário possam criar as salas na aplicação.
 
 #### *Tasks*
 
@@ -24,7 +24,7 @@ TS - Eu como desenvolvedor desejo criar na API a criação das salas para que os
 
 -------
 
-TS - Eu como desenvolvedor desejo estudar sobre testes na API para automatizar os testes.
+TS06 - Eu como desenvolvedor desejo estudar sobre testes na API para automatizar os testes.
 
 #### *Tasks*
 
@@ -38,7 +38,7 @@ TS - Eu como desenvolvedor desejo estudar sobre testes na API para automatizar o
 
 -------
 
-TS - Eu como desenvolvedor desejo refatorar as rotas das salas para que o usuário possa criar a sala corretamente.
+TS07 - Eu como desenvolvedor desejo refatorar as rotas das salas para que o usuário possa criar a sala corretamente.
 
 #### *Tasks*
 
@@ -54,7 +54,7 @@ TS - Eu como desenvolvedor desejo refatorar as rotas das salas para que o usuár
 
 -------
 
-TS - Eu como desenvolvedor desejo refatorar a navegação para que aumente a experiência do usuário.
+TS08 - Eu como desenvolvedor desejo refatorar a navegação para que aumente a experiência do usuário.
 
 #### *Tasks*
 
@@ -68,7 +68,7 @@ TS - Eu como desenvolvedor desejo refatorar a navegação para que aumente a exp
 
 -------
 
-TS - Eu como desenvolvedor desejo refatorar a criação das salas para que fique mais fácil para o usuário.
+TS09 - Eu como desenvolvedor desejo refatorar a criação das salas para que fique mais fácil para o usuário.
 
 #### Critérios de Aceitação
 
