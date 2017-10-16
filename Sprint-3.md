@@ -9,7 +9,7 @@
 
 ## 1. Histórias da Sprint
 
-*TS* - Eu como desenvolvedor desejo criar a parte da API, que envolve as pesquisas de salas que o usuário participa.
+*TS10* - Eu como desenvolvedor desejo criar a parte da API, que envolve as pesquisas de salas que o usuário participa.
  
 #### *Tasks*
 
@@ -30,7 +30,7 @@
 
 -------
 
-*TS* - Eu como desenvolvedor desejo criar a parte da API, que envolve as pesquisas de salas que o usuário não participa.
+*TS11* - Eu como desenvolvedor desejo criar a parte da API, que envolve as pesquisas de salas que o usuário não participa.
 
 #### *Tasks*
 
@@ -51,7 +51,7 @@
 
 --------
 
-*TS* - Eu como desenvolvedor desejo criar a parte da API, que envolve as pesquisas de todas as salas.
+*TS12* - Eu como desenvolvedor desejo criar a parte da API, que envolve as pesquisas de todas as salas.
 #### *Tasks*
 
 - [ ] Encontrar todas as salas no banco de dados.
@@ -70,7 +70,7 @@
 
 -------
 
-*TS* - Eu como desenvolvedor desejo criar a parte da API, que deleta as salas criadas.
+*TS13* - Eu como desenvolvedor desejo criar a parte da API, que deleta as salas criadas.
 
 #### *Tasks*
 
@@ -86,7 +86,7 @@
 
 -----------
 
-*TS* - Eu como desenvolvedor desejo criar a parte da API, que seleciona os exames dos usuários.
+*TS14* - Eu como desenvolvedor desejo criar a parte da API, que seleciona os exames dos usuários.
 
 #### *Tasks*
 
@@ -107,7 +107,7 @@
 
 -----------
 
-*TS* - Eu como desenvolvedor desejo criar a parte da API, que crie os exames dos usuários.
+*TS15* - Eu como desenvolvedor desejo criar a parte da API, que crie os exames dos usuários.
 
 #### *Tasks*
 
@@ -123,7 +123,7 @@
 
 -----------
 
-*TS* - Eu como desenvolvedor desejo criar a parte da API, que deleta os exames criados pelos usuários.
+*TS16* - Eu como desenvolvedor desejo criar a parte da API, que deleta os exames criados pelos usuários.
 
 #### *Tasks*
 
