@@ -85,3 +85,56 @@
 *Responsáveis:* .
 
 -----------
+
+*TS* - Eu como desenvolvedor desejo criar a parte da API, que seleciona os exames dos usuários.
+
+#### *Tasks*
+
+- [ ] Verificar se o usuário possui algum exame.
+- [ ] Encontrar e selecionar os exames dos usuário.
+
+#### *Critérios de Aceitação*
+
+- [ ] Verificar se o usuário possui algum exame.
+
+- [ ] Encontrar o exame do usuário.
+
+- [ ] Selecionar o exame do usuário.
+
+- [ ] O código adicionado deve ser testado.
+
+*Responsáveis:* .
+
+-----------
+
+*TS* - Eu como desenvolvedor desejo criar a parte da API, que crie os exames dos usuários.
+
+#### *Tasks*
+
+- [ ]Criar os exames dos usuários.
+
+#### *Critérios de Aceitação*
+
+- [ ] Criar os exames dos usuários.
+
+- [ ] O código adicionado deve ser testado.
+
+*Responsáveis:* .
+
+-----------
+
+*TS* - Eu como desenvolvedor desejo criar a parte da API, que deleta os exames criados pelos usuários.
+
+#### *Tasks*
+
+- [ ] Deletar exame criado por usuário.
+
+#### *Critérios de Aceitação*
+
+- [ ] Deletar exame criado por usuário.
+
+- [ ] O código adicionado deve ser testado.
+
+*Responsáveis:* .
+
+-----------
