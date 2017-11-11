@@ -23,7 +23,7 @@ O aplicativo está disponível para download na [Play Store](https://play.google
 |  Ana Carolina Carvalho da Silva  |     MDS    | [anacarolinacsilva@outlook.com]() |   [@anacarolcs](https://github.com/anacarolcs)  |
 |       Arthur Barbosa Diniz       |     MDS    |     [arthurbdiniz@gmail.com]()    |  [@arthurbdiniz](https://github.com/arthurbdiniz) |
 |      Bruna Pinos de Oliveira     |     MDS    |     [bruna.pinos@gmail.com]()     |   [@brunapinos](https://github.com/brunapinos)  |
-| Guilherme Augusto Nunes da Silva |     MDS    |  [guilherme.francais@gmail.com]() |   [@guiaugusto](https://github.com/guiaugusto)  |
+| Guilherme Augusto Nunes Silva |     MDS    |  [guilherme.francais@gmail.com]() |   [@guiaugusto](https://github.com/guiaugusto)  |
 |    Guilherme Guimarães Lacerda   |     MDS    |     [guiglacerda@gmail.com]()     |   [@guilacerda](https://github.com/guilacerda)  |
 |     Ícaro Pereira de Oliveira    |     MDS    |       [icarooliv2@gmail.com]()    |   [@icarooliv](https://github.com/icarooliv)   |
 |       Weyler Almeida Gomes       |     MDS    |       [weyler180@gmail.com]()     | [@weyleralmeida](https://github.com/weyleralmeida) |
